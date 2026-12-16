@@ -2,6 +2,9 @@
 :root {
 	--accent-color: #800000;  /* could also be coded #800 */
 	--gradient-color: #f6bb73;
+	--light-menu: white;
+	--mid-menu: antiquewhite;
+	--dark-menu: black;
 }
 
 /* reset */
@@ -132,5 +135,24 @@ footer {
 	flex-wrap: wrap;
 	& li {
 		flex-basis: 20%;
+	}
+}
+
+.navbar {
+	background-color: var(--accent-color);
+	& a {
+		display: block;
+		padding: 1em;
+		text-decoration: none;
+		color: var(--light-menu);
+	}
+	& a:hover, & a:focus, & a.current {
+		background-color: var(--mid-menu);
+		color: var(--dark-menu);
+	}
+	& ul {
+		margin: 0;
+		padding: 0;
+		list-style-type: none;
 	}
 }
