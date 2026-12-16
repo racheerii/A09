@@ -158,3 +158,28 @@ footer {
 		list-style-type: none;
 	}
 }
+
+.menu li:has(.submenu) {
+	position: relative;
+	& small {
+		margin-left: .25em;
+	}
+	&:hover > .submenu {
+		display: block;
+	}
+}
+
+.submenu {
+	position: absolute;
+	left: 0;
+	right: 0;
+	background-color: var(--accent-color);
+	color: var(--light-menu);
+	display: none;
+	& > li a {
+		margin: 0 2px 2px;
+	}
+}
+
+.menu > li:first-child a { margin-left: 0;}
+.menu > li:last-child a { margin-right: 0;}
