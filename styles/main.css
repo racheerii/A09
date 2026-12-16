@@ -135,6 +135,7 @@ footer {
 	flex-wrap: wrap;
 	& li {
 		flex-basis: 20%;
+		text-align: center;
 	}
 }
 
@@ -145,6 +146,7 @@ footer {
 		padding: 1em;
 		text-decoration: none;
 		color: var(--light-menu);
+		margin: 0 1px 2px;
 	}
 	& a:hover, & a:focus, & a.current {
 		background-color: var(--mid-menu);
